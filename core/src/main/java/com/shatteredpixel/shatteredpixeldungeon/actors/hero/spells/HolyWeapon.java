@@ -46,7 +46,7 @@ public class HolyWeapon extends ClericSpell {
 
 	@Override
 	public float chargeUse(Hero hero) {
-		return 2;
+		return 999;
 	}
 
 	@Override

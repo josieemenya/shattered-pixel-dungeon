@@ -527,7 +527,10 @@ public class Dungeon {
 	}
 
 	public static boolean posNeeded() {
+		return true;
 		//2 POS each floor set
+		/*
+
 		int posLeftThisSet = 2 - (LimitedDrops.STRENGTH_POTIONS.count - (depth / 5) * 2);
 		if (posLeftThisSet <= 0) return false;
 
@@ -540,9 +543,14 @@ public class Dungeon {
 		if (targetPOSLeft < posLeftThisSet) return true;
 		else return false;
 
+		 */
+
 	}
 	
 	public static boolean souNeeded() {
+		return true;
+		/*
+
 		int souLeftThisSet;
 		//3 SOU each floor set
 		souLeftThisSet = 3 - (LimitedDrops.UPGRADE_SCROLLS.count - (depth / 5) * 3);
@@ -551,6 +559,8 @@ public class Dungeon {
 		int floorThisSet = (depth % 5);
 		//chance is floors left / scrolls left
 		return Random.Int(5 - floorThisSet) < souLeftThisSet;
+
+		 */
 	}
 	
 	public static boolean asNeeded() {
